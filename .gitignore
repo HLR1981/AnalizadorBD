@@ -1,0 +1,30 @@
+# Ignorar carpetas del sistema y de VSCode
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+*.tmp
+*.pyc
+.DS_Store
+
+# Ignorar archivos de OneDrive
+OneDrive*/
+*/OneDrive*/
+
+# Ignorar archivos grandes y temporales
+*.db
+*.sqlite3
+*.zip
+*.rar
+
+# Ignorar caché de Streamlit y Python
+.streamlit/
+*.pkl
+*.env
+# Ignorar carpetas de usuario y del sistema
+AppData/
+*/AppData/
+*.tmp
+*.log
+*.cache/
+
